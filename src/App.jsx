@@ -26,8 +26,8 @@ import {
 const LINKS = {
   github: 'https://github.com/daffapratamaadianto',
   linkedin: 'https://www.linkedin.com/in/daffa-pratama-profile',
-  instagram: 'instagram.com/dp_sho0t/',
-  gdrive: 'https://drive.google.com/file/d/1De_jnZbqsLzbfchN3RNHrOC6dinWd4Jn/view?usp=drive_link',
+  instagram: 'https://www.instagram.com/dp_sho0t/',
+  gdrive: 'https://drive.google.com/file/d/1APLUqMUho76E3N1awT0A3goFn62Z5Xbb/view?usp=sharing',
   email: 'daffapratama322@gmail.com',
 };
 
@@ -37,7 +37,7 @@ const SKILLS = [
     icon: <Code size={20} />,
   },
   {
-    name: 'Basic Express.js, Basic React.js, Basic Laravel )',
+    name: 'Basic Express.js, Basic React.js, Basic Laravel ',
     icon: <Globe size={20} />,
   },
   {
@@ -45,7 +45,7 @@ const SKILLS = [
     icon: <Database size={20} />,
   },
   {
-    name: 'Functional Testing, Test Case Design, Bug Reporting',
+    name: 'Functional Testing, Test Case Design, Test Scenario, Blackbox Testing, API Testing',
     icon: <ClipboardCheck size={20} />,
   },
   {
@@ -53,7 +53,7 @@ const SKILLS = [
     icon: <GitBranch size={20} />,
   },
   {
-    name: 'Canva, Figma',
+    name: 'Canva, Figma, Draw.io',
     icon: <Palette size={20} />,
   },
 ];
@@ -65,9 +65,9 @@ const EXPERIENCE = [
     period: 'September 2025 - Desember 2025',
     description: [
       'Mengembangkan website E-Learning berbasis Moodle untuk mendukung kegiatan pembelajaran dan pelatihan secara daring.',
-      'Mempelajari pipeline CI/CD untuk mengotomatisasi proses build, pengujian, dan deployment aplikasi',
+      'Mempelajari pipeline CI/CD untuk mengotomatisasi proses build, pengujian.',
       'Melakukan containerization aplikasi Moodle menggunakan Docker ',
-      'Menggunakan Git untuk mengelola versi kode, melacak perubahan, serta mendukung kolaborasi dan integrasi dalam proses pengembangan aplikasi',
+      'Kustomisasi tema, penambahan plugin seperti menambahkan course, isi materi, kuis, sertifikat.',
     ],
   },
   {
@@ -224,7 +224,8 @@ const PROJECTS = [
       `${import.meta.env.BASE_URL}images/digital4.jpeg`,
       
     ],
-    tech: ['React.js', 'Express.js', 'JavaScript', 'HTML', 'CSS'],
+    tech: ['Laravel', 'PHP']
+   ,
     status: '',
   },
     {
@@ -236,7 +237,35 @@ const PROJECTS = [
       `${import.meta.env.BASE_URL}images/cc4.jpg`,
       `${import.meta.env.BASE_URL}images/cc5.jpg`,
     ],
-    tech: ['Laravel', 'PHP', 'HTML', 'CSS'],
+     tech: ['React.js', 'Express.js', 'JavaScript', 'Tailwind' ]
+    ,
+    status: '',
+  },
+    {
+    title: 'UML Sistem Analis and Desain',
+    images: [
+      `${import.meta.env.BASE_URL}images/usecase.jpeg`,
+      `${import.meta.env.BASE_URL}images/activitydiagramagent.jpeg`,
+      `${import.meta.env.BASE_URL}images/activitydiagrampembeli.jpeg`,
+      `${import.meta.env.BASE_URL}images/activityadminproperty.jpg`,
+      `${import.meta.env.BASE_URL}images/sequanceadmin.jpeg`,
+      `${import.meta.env.BASE_URL}images/sequencepembeli.jpeg`,
+     
+    ],
+     tech: ['Draw.io']
+    ,
+    status: '',
+  },
+    {
+    title: 'Software Testing ',
+    images: [
+      `${import.meta.env.BASE_URL}images/qa1.jpeg`,
+      `${import.meta.env.BASE_URL}images/qa2.jpeg`,
+      `${import.meta.env.BASE_URL}images/qa3.jpeg`,
+      `${import.meta.env.BASE_URL}images/qa4.jpeg`,
+    ],
+     tech: ['Test Scenario','Test Case','Blackbox Testing', 'Api Testing']
+    ,
     status: '',
   },
   {
@@ -253,6 +282,15 @@ const PROJECTS = [
     images: [
       `${import.meta.env.BASE_URL}images/fotokemenkeu.jpeg`,
       `${import.meta.env.BASE_URL}images/sertifkemenkeu.jpg`,
+    ],
+    tech: [],
+    status: '',
+  },
+  {
+    title: 'Sertifikat Pusat Pelatihan Kerja Daerah Jakarta Pusat ',
+    images: [
+      `${import.meta.env.BASE_URL}images/ppkd.jpeg`,
+      
     ],
     tech: [],
     status: '',
@@ -414,17 +452,10 @@ const Hero = () => {
             </span> */}
 
           <h2 className="mb-8 text-2xl font-light text-slate-400 md:text-3xl">
-            Backend Engineer & QA Engineer
+           System Analyst, Web Developer, QA Engineer
           </h2>
-          <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-slate-400">
-            Fresh graduate S1 Sistem Informasi dari Universitas Bina Sarana Informatika yang memiliki
-            minat di bidang Backend Web Development dan Quality Assurance (QA) Engineer. Memiliki
-            ketertarikan dalam pengembangan aplikasi, pengelolaan database, pembuatan API, serta
-            pengujian aplikasi untuk memastikan fungsionalitas berjalan sesuai kebutuhan tanpa
-            adanya bug. Terus mengembangkan kemampuan melalui pembelajaran mandiri dan proyek
-            pribadi. Memiliki kemauan untuk belajar, mampu beradaptasi dengan hal baru, serta ingin
-            memperoleh pengalaman kerja dan mengembangkan keterampilan di bidang teknologi informasi
-            melalui kesempatan magang.
+          <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-slate-400 text-justify">
+            Fresh graduate S1 program studi Sistem Informasi dari Universitas Bina Sarana Informatika yang memiliki minat di bidang System Analyst, Quality Assurance (QA) Engineer, Backend Web Developer. Saya memiliki kemampuan pada analisis dan perancangan sistem seperti menganalisis kebutuhan pengguna, membuat alur sistem, merancang sistem informasi sesuai kebutuhan, serta pengujian aplikasi atau web testing seperti test scenario, test case,  blackbox testing, api testing. Selalu mengembangkan kemampuan melalui pembelajaran mandiri dan proyek pribadi. Memiliki kemauan untuk belajar, mampu beradaptasi dengan hal baru, serta ingin memperoleh pengalaman kerja dan mengembangkan keterampilan di bidang teknologi informasi melalui kesempatan magang ini.
           </p>
 
           <div className="flex justify-center gap-4">
@@ -507,10 +538,10 @@ const Experience = () => {
               viewport={{ once: false, amount: 0.3 }}
               className="relative pl-8 md:pl-0"
             >
-              <div className="bg-primary-600 ring-dark-900 absolute top-2 left-[-9px] hidden h-4 w-4 rounded-full ring-4 md:block" />
+              <div className="bg-primary-600 ring-dark-900 absolute top-2 left-[-10px] hidden h-4 w-4 rounded-full ring-4 md:block" />
 
               <div className="items-start gap-8 md:grid md:grid-cols-12">
-                <div className="mb-2 pt-1 font-mono text-sm text-slate-400 md:col-span-4 md:mb-0 md:text-right">
+                <div className="mb-2 pl-6 pt-1 font-mono text-sm text-slate-400 md:col-span-4 md:mb-0 md:text-left">
                   {exp.period}
                 </div>
                 <div className="md:col-span-8">
